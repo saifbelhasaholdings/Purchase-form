@@ -36,7 +36,7 @@ Click a selection box to tick or untick it. Selection boxes can also be toggled 
 
 ## Toolbar Actions
 
-- **+ Add Row / − Remove Row:** Change the number of item rows. The form starts with 20 and supports between 8 and 40.
+- **Add Row / Remove Row:** Change the number of item rows. The form starts with 20 and supports between 8 and 40.
 - **Export:** Download the filled form as a `.json` file so it can be reopened or shared later.
 - **Import:** Open a previously exported `.json` file. This replaces the current entries.
 - **Clear Form:** Reset all entries to their defaults.
